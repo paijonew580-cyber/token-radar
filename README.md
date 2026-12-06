@@ -1,4 +1,8 @@
-# Token Launch Radar
+# token-radar
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/paijonew580-cyber/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/paijonew580-cyber/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Ranks the pre-token protocols of one sealed DefiLlama snapshot by the value a
 token launch would plausibly carry, and turns each rank into a costed farm plan.
@@ -23,11 +27,11 @@ median multiple and per-category median multiples. Wrapped, staked, versioned
 and exchange products are excluded from the early board with reasons counted in
 the board's audit block; every watchlist protocol is always ranked.
 
-## Run
+## Run it
 
 Node 22, standard library only, no network:
 
-```
+```sh
 node main.ts --input <snapshot.json|directory>
 ```
 
@@ -35,3 +39,6 @@ Writes `board.json`, `data.js`, `dashboard/`, `screenshots/` and
 `dossier.json` (built by the unmodified `vendor/makefun-board.ts`) to `/output`,
 or to `$MAKEFUN_OUTPUT_DIR` when set. Two runs over the same snapshot are
 byte-identical.
+
+---
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
